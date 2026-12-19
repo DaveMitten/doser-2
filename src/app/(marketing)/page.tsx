@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { AppStoreButton } from "@/components/marketing/AppStoreButton";
-import { PhoneFrame, ScreenSlice } from "@/components/marketing/Screens";
+import { PhoneFrame, ScreenCrop } from "@/components/marketing/Screens";
 import { SignupForm } from "@/components/marketing/SignupForm";
 import { APP_STORE_LIVE } from "@/config/app-store";
 import Link from "next/link";
@@ -30,7 +30,7 @@ const STEPS = [
     card: "bg-mk-card-plum",
     num: "text-mk-lilac",
     screen: "totals" as const,
-    from: 0.128,
+    crop: { x: 12, y: 314, w: 1182, h: 743 }, // session total card
   },
   {
     n: "02",
@@ -39,7 +39,7 @@ const STEPS = [
     card: "bg-mk-card-amber",
     num: "text-mk-amber",
     screen: "sessions" as const,
-    from: 0.237,
+    crop: { x: 18, y: 610, w: 1170, h: 744 }, // latest session card
   },
   {
     n: "03",
@@ -48,7 +48,7 @@ const STEPS = [
     card: "bg-mk-card-green",
     num: "text-mk-accent",
     screen: "prescriptions" as const,
-    from: 0.2,
+    crop: { x: 12, y: 514, w: 1182, h: 776 }, // first two prescription cards
   },
 ];
 
@@ -117,7 +117,7 @@ export default function Home() {
           <PhoneFrame
             screen="home"
             priority
-            className="mx-auto mt-6 w-[260px] lg:absolute lg:left-[171px] lg:top-[77px] lg:mt-0 lg:w-[250px]"
+            className="mx-auto mt-6 w-[260px] lg:absolute lg:left-[176px] lg:top-[72px] lg:mt-0 lg:w-[240px]"
           />
           <p className="relative mt-5 inline-flex h-6 items-center rounded-full bg-mk-overlay px-3.5 text-[10px] text-mk-text-2 lg:absolute lg:bottom-4 lg:right-[30px] lg:mt-0">
             Screenshot from the Doser app · example data
@@ -161,8 +161,8 @@ export default function Home() {
             <article key={s.n} className={`${s.card} flex flex-col rounded-[24px] p-6`}>
               <p className={`text-[11px] font-medium leading-[1.4] ${s.num}`}>{s.n}</p>
               <h3 className="mt-5 text-[25px] font-medium leading-[1.4]">{s.title}</h3>
-              <p className="mt-2 text-[14px] leading-[1.4] text-mk-text-2">{s.body}</p>
-              <ScreenSlice screen={s.screen} from={s.from} className="mt-6" />
+              <p className="mb-6 mt-2 text-[14px] leading-[1.4] text-mk-text-2">{s.body}</p>
+              <ScreenCrop screen={s.screen} crop={s.crop} className="mt-auto" />
             </article>
           ))}
         </div>
@@ -174,9 +174,9 @@ export default function Home() {
       {/* Features */}
       <section id="features" className="scroll-mt-6 bg-mk-raised">
         <div className={`${wrap} grid gap-12 py-[86px] lg:grid-cols-[595px_1fr] lg:gap-[90px]`}>
-          <div className="flex items-end justify-center gap-5 overflow-hidden rounded-[24px] bg-mk-overlay px-6 pt-8 sm:gap-8">
-            <PhoneFrame screen="totals" className="w-[46%] max-w-[240px] translate-y-6" sizes="240px" />
-            <PhoneFrame screen="prescriptions" className="w-[46%] max-w-[240px] -translate-y-2" sizes="240px" />
+          <div className="flex items-center justify-center gap-5 rounded-[24px] bg-mk-overlay p-6 sm:gap-8 sm:p-8">
+            <PhoneFrame screen="totals" className="w-[46%] max-w-[240px]" sizes="240px" />
+            <PhoneFrame screen="prescriptions" className="w-[46%] max-w-[240px]" sizes="240px" />
           </div>
 
           <div className="lg:pt-[3px]">
@@ -235,9 +235,9 @@ export default function Home() {
             Read the questions&nbsp;&nbsp;↓
           </a>
         </div>
-        <div className="flex flex-col overflow-hidden rounded-[26px] bg-mk-plum px-7 pt-[30px]">
-          <PhoneFrame screen="sessions" className="mx-auto w-[260px] translate-y-3 lg:w-[290px]" sizes="290px" />
-          <p className="relative -mx-7 bg-mk-plum px-7 py-4 text-[10px] leading-[1.4] text-mk-text-2">
+        <div className="flex flex-col items-center gap-5 rounded-[26px] bg-mk-plum px-7 py-[30px]">
+          <PhoneFrame screen="sessions" className="w-[240px] lg:w-[270px]" sizes="270px" />
+          <p className="self-start text-[10px] leading-[1.4] text-mk-text-2">
             Session history in the Doser app · example data
           </p>
         </div>

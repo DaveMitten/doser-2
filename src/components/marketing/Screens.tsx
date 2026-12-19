@@ -42,33 +42,33 @@ export function PhoneFrame({
   );
 }
 
+/** A rectangle in screenshot pixels (1206 × 2622). */
+export type Crop = { x: number; y: number; w: number; h: number };
+
 /**
- * A horizontal slice of a screenshot, for the small previews inside cards.
- * `from` is where the slice starts, as a fraction of the screenshot's height;
- * the container's aspect ratio sets how much is shown.
+ * Part of a screenshot — one app card plus an even margin of the app's own
+ * background on every side — for the small previews inside cards. Measured
+ * from the screenshots in public/screens; re-measure if they are replaced.
  */
-export function ScreenSlice({
-  screen,
-  from,
-  aspect = "360 / 210",
-  className,
-}: {
-  screen: ScreenName;
-  from: number;
-  aspect?: string;
-  className?: string;
-}) {
+export function ScreenCrop({ screen, crop, className }: { screen: ScreenName; crop: Crop; className?: string }) {
   const { src, alt } = SCREENS[screen];
   return (
-    <div className={cn("relative overflow-hidden rounded-[16px] bg-mk-raised", className)} style={{ aspectRatio: aspect }}>
+    <div
+      className={cn("relative overflow-hidden rounded-[16px] bg-[#0e0e0e]", className)}
+      style={{ aspectRatio: `${crop.w} / ${crop.h}` }}
+    >
       <Image
         src={src}
         alt={alt}
         width={SHOT_W}
         height={SHOT_H}
-        sizes="(min-width: 1024px) 360px, 90vw"
-        className="absolute left-0 top-0 h-auto w-full"
-        style={{ transform: `translateY(-${from * 100}%)` }}
+        sizes="(min-width: 1024px) 1000px, 250vw"
+        className="absolute h-auto max-w-none"
+        style={{
+          width: `${(SHOT_W / crop.w) * 100}%`,
+          left: `${(-crop.x / crop.w) * 100}%`,
+          top: `${(-crop.y / crop.h) * 100}%`,
+        }}
       />
     </div>
   );
