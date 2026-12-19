@@ -80,11 +80,8 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className={`${wrap} grid gap-12 pb-16 pt-6 lg:grid-cols-[1fr_592px] lg:gap-6 lg:pb-[72px]`}>
-        <div className="lg:pt-[29px]">
-          <p className="inline-flex h-8 items-center rounded-full bg-mk-overlay px-4 text-[10px] font-semibold tracking-[1.1px] text-mk-accent">
-            A PERSONAL RECORD. EVERY DAY.
-          </p>
-          <h1 className="mt-6 text-[38px] font-medium leading-[1.06] tracking-[-1.8px] sm:text-[48px] sm:tracking-[-2.4px] md:text-[72px] md:tracking-[-3.8px]">
+        <div className="lg:self-center">
+          <h1 className="text-[38px] font-medium leading-[1.06] tracking-[-1.8px] sm:text-[48px] sm:tracking-[-2.4px] md:text-[72px] md:tracking-[-3.8px]">
             Your sessions.
             <br />
             Your prescription.
