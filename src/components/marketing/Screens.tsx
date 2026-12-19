@@ -3,9 +3,9 @@ import { cn } from "@/lib/utils";
 
 /** Real screenshots of the iOS app (1206 × 2622, iPhone 6.9"), in public/screens. */
 export const SCREENS = {
-  home: { src: "/screens/home.jpg", alt: "Doser home screen: weekly totals, last session summary and prescription stock" },
+  home: { src: "/screens/home.jpg", alt: "Doser home screen: weekly totals, last session summary and prescriptions" },
   totals: { src: "/screens/totals.jpg", alt: "Doser Totals screen: a session total worked out from the amount and potency entered" },
-  prescriptions: { src: "/screens/prescriptions.jpg", alt: "Doser prescriptions screen: stock left on each prescription, with a low-stock flag" },
+  prescriptions: { src: "/screens/prescriptions.jpg", alt: "Doser prescriptions screen: how much is left on each prescription, with a flag when one runs low" },
   sessions: { src: "/screens/sessions.jpg", alt: "Doser session history: each session with time, amount and effects noted" },
 } as const;
 
