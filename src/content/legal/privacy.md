@@ -1,7 +1,8 @@
 # Doser — Privacy Policy
 
-**Last updated:** 25 November 2026
-**Applies to:** the Doser mobile app for iOS (bundle identifier `com.doser.mobile`).
+**Last updated:** 19 December 2026
+**Applies to:** the Doser mobile app for iOS (bundle identifier `com.doser.mobile`) and the
+Doser website, doserapp.com.
 
 ---
 
@@ -131,6 +132,20 @@ To be explicit, Doser does **not** collect or access:
 
 <!-- Maintainers: re-check section 4.7 before each App Store submission. -->
 
+### 4.7a Email updates from our website
+
+If you sign up for email updates on doserapp.com, we collect your **email address**, when you
+signed up and whether you have unsubscribed. Signing up is optional and needs you to tick a
+box agreeing to emails. It is separate from the app: it does not create an account, and it is
+not linked to any health data.
+
+We use your address only to send occasional news about Doser, such as when the app launches.
+Every email has an **unsubscribe link**; you can also ask us at **support@doserapp.com**. When
+the form is submitted, your IP address is used briefly to stop the form being abused.
+
+The website itself is hosted by Vercel, which keeps standard request logs, and uses Vercel Web
+Analytics to count page views. That analytics does not use cookies and does not identify you.
+
 ### 4.8 Crash reports
 
 When the app crashes or hits an unexpected error, it sends a crash report to our
@@ -154,6 +169,9 @@ none of these providers is permitted to use your data for their own purposes.
 | **Adapty** | Manages subscription status and entitlements | A subscription profile identifier and your purchase/entitlement status. **No health data.** |
 | **Sentry** (Functional Software, Inc.) | Error and crash reporting | The crash reports described in section 4.8. **No health data** |
 | **Apple** | Processes App Store payments | Your payment details, which go to Apple directly — **we never see or store card details** |
+| **Resend** | Stores the email signup list and sends our email updates | Your email address and subscription status (section 4.7a). **No health data** |
+| **Vercel** | Hosts the doserapp.com website | Website requests, including your IP address, and page-view counts. **No health data** |
+| **Upstash** | Limits how often the website’s forms can be submitted | A short-lived record keyed to your IP address. **No health data** |
 
 If we are running without a subscription provider configured, no data is sent to Adapty at
 all and all users are treated as being on the free tier.
@@ -161,14 +179,16 @@ all and all users are treated as being on the free tier.
 Hosting region: your account and health data are stored in **Ireland (EU), in Amazon Web
 Services’ eu-west-1 region**, and our API runs in London. Some of these providers are based
 outside the UK, or use sub-processors outside the UK and EEA: Supabase’s contracting entity is
-in Singapore, and Adapty, Sentry and Fly.io are in the United States. Where personal data
+in Singapore, and Adapty, Sentry, Fly.io, Resend, Vercel and Upstash are in the United States. Where personal data
 leaves the UK, the transfer is protected by:
 
 - the **EU Standard Contractual Clauses with the UK Information Commissioner’s International
   Data Transfer Addendum**, under our data processing agreements with Supabase, Adapty and
   Sentry; and
 - the **UK Extension to the EU–US Data Privacy Framework**, under which Sentry and Fly.io are
-  certified.
+  certified; and
+- the data processing terms of Resend, Vercel and Upstash, which include the EU Standard
+  Contractual Clauses with the UK Addendum.
 
 You can ask us for a copy of these safeguards using the contact details in section 13.
 
@@ -182,6 +202,7 @@ You can ask us for a copy of these safeguards using the contact details in secti
 | Storing your prescriptions, sessions, devices and preferences | Explicit consent (Art. 9(2)(a)), as this is health data |
 | Managing your subscription and entitlements | Performance of a contract |
 | Keeping the service secure and preventing abuse | Legitimate interests |
+| Sending email updates you signed up for on our website | Consent — withdraw it at any time with the unsubscribe link |
 
 ---
 
@@ -196,6 +217,10 @@ account.
 
 Backups taken by our hosting provider may retain a copy for up to **7 days**
 before they expire on their normal rotation.
+
+Your email signup is kept until you unsubscribe or ask us to delete it. After you unsubscribe,
+we keep your address marked as unsubscribed so we do not email you again; ask us if you want it
+removed completely.
 
 ---
 

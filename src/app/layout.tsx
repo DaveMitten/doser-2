@@ -18,9 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Doser - The Smartest Cannabis Calculator",
+  title: "Doser — a personal log for UK medical cannabis patients",
   description:
-    "Take control of your cannabis experience with precision dosing, personalized recommendations, and comprehensive tracking—all in one intelligent platform.",
+    "A simple record-keeping app for adults with a UK medical cannabis prescription. Log sessions, track prescription stock and note how you felt.",
 };
 
 export default function RootLayout({
