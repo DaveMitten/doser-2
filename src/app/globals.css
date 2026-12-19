@@ -305,3 +305,28 @@ body::-webkit-scrollbar-thumb:hover {
 .scrollbar-doser:hover::-webkit-scrollbar {
   width: 8px;
 }
+
+/* Marketing site palette — from the Figma frame "Doser — Marketing website - done" */
+@theme inline {
+  --color-mk-base: #0e0e0d;
+  --color-mk-raised: #191d19;
+  --color-mk-overlay: #242924;
+  --color-mk-input: #202620;
+  --color-mk-selected: #254f3a;
+  --color-mk-track: #303b31;
+  --color-mk-stepper: #2c342d;
+  --color-mk-muted: #45604b;
+  --color-mk-accent: #a4d1b6;
+  --color-mk-on-accent: #14271b;
+  --color-mk-text: #e5e6e2;
+  --color-mk-text-2: #adb6ac;
+  --color-mk-on-selected-2: #c3d8c7;
+  --color-mk-lime: #d9ec9b;
+  --color-mk-lilac: #bab1dd;
+  --color-mk-amber: #e8c68a;
+  --color-mk-plum: #262433;
+  --color-mk-card-plum: #292432;
+  --color-mk-card-amber: #2a271f;
+  --color-mk-card-green: #222d25;
+  --font-inter: var(--font-inter-sans), ui-sans-serif, system-ui, sans-serif;
+}
