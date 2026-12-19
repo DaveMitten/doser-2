@@ -8,7 +8,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Doser — a personal log for UK medical cannabis patients",
   description:
-    "Doser is a simple record-keeping app for adults with a UK medical cannabis prescription. Log sessions, track prescription stock and note how you felt.",
+    "Doser is a simple record-keeping app for adults with a UK medical cannabis prescription. Log sessions, keep track of your prescriptions and note how you felt.",
 };
 
 /*
@@ -43,7 +43,7 @@ const STEPS = [
   },
   {
     n: "03",
-    title: "Keep track of stock",
+    title: "Track your prescriptions",
     body: "See what’s left on each prescription, with a heads-up when it’s running low.",
     card: "bg-mk-card-green",
     num: "text-mk-accent",
@@ -80,14 +80,11 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className={`${wrap} grid gap-12 pb-16 pt-6 lg:grid-cols-[1fr_592px] lg:gap-6 lg:pb-[72px]`}>
-        <div className="lg:pt-[29px]">
-          <p className="inline-flex h-8 items-center rounded-full bg-mk-overlay px-4 text-[10px] font-semibold tracking-[1.1px] text-mk-accent">
-            A PERSONAL RECORD. EVERY DAY.
-          </p>
-          <h1 className="mt-6 text-[48px] font-medium leading-[1.06] tracking-[-2.4px] md:text-[72px] md:tracking-[-3.8px]">
+        <div className="lg:self-center">
+          <h1 className="text-[38px] font-medium leading-[1.06] tracking-[-1.8px] sm:text-[48px] sm:tracking-[-2.4px] md:text-[72px] md:tracking-[-3.8px]">
             Your sessions.
             <br />
-            Your stock.
+            Your prescription.
             <br />
             Your record.
           </h1>
@@ -137,7 +134,7 @@ export default function Home() {
             not perfect routines.
           </p>
           <p className="text-[14px] leading-[1.35]">01&nbsp;&nbsp;&nbsp;Quick session logging</p>
-          <p className="text-[14px] leading-[1.35]">02&nbsp;&nbsp;&nbsp;Prescription stock at a glance</p>
+          <p className="text-[14px] leading-[1.35]">02&nbsp;&nbsp;&nbsp;Your prescriptions at a glance</p>
           <p className="text-[14px] leading-[1.35]">03&nbsp;&nbsp;&nbsp;Your notes, in one place</p>
         </div>
       </section>
@@ -199,7 +196,7 @@ export default function Home() {
               {[
                 "Weekly totals, day by day",
                 "Session totals worked out from what you enter",
-                "Stock left on every prescription",
+                "What’s left on every prescription",
               ].map((item) => (
                 <li key={item} className="flex items-baseline gap-3">
                   <span aria-hidden="true" className="text-[17px] text-mk-lime">
@@ -223,7 +220,7 @@ export default function Home() {
             Better conversations.
           </h2>
           <p className="mt-8 max-w-[580px] text-[17px] leading-[1.4] text-mk-text-2">
-            What happens between appointments matters. Doser keeps your sessions, notes and stock in one place, so
+            What happens between appointments matters. Doser keeps your sessions, notes and prescriptions in one place, so
             you can look back before you speak to your prescriber.
           </p>
           <p className="mt-7 max-w-[590px] text-[15px] leading-[1.4]">

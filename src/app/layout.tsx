@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Doser — a personal log for UK medical cannabis patients",
   description:
-    "A simple record-keeping app for adults with a UK medical cannabis prescription. Log sessions, track prescription stock and note how you felt.",
+    "A simple record-keeping app for adults with a UK medical cannabis prescription. Log sessions, keep track of your prescriptions and note how you felt.",
 };
 
 export default function RootLayout({
