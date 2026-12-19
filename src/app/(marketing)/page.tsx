@@ -84,10 +84,10 @@ export default function Home() {
           <p className="inline-flex h-8 items-center rounded-full bg-mk-overlay px-4 text-[10px] font-semibold tracking-[1.1px] text-mk-accent">
             A PERSONAL RECORD. EVERY DAY.
           </p>
-          <h1 className="mt-6 text-[48px] font-medium leading-[1.06] tracking-[-2.4px] md:text-[72px] md:tracking-[-3.8px]">
+          <h1 className="mt-6 text-[38px] font-medium leading-[1.06] tracking-[-1.8px] sm:text-[48px] sm:tracking-[-2.4px] md:text-[72px] md:tracking-[-3.8px]">
             Your sessions.
             <br />
-            Your stock.
+            Your prescription.
             <br />
             Your record.
           </h1>
