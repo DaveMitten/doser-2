@@ -28,6 +28,17 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
         </nav>
         <AppStoreButton size="sm" className="hidden sm:inline-flex" />
       </header>
+      {/* Below desktop the links move to their own row under the logo. */}
+      <nav
+        aria-label="Main (compact)"
+        className="mx-auto -mt-4 flex max-w-[1440px] gap-6 overflow-x-auto px-5 pb-4 text-[14px] md:px-20 lg:hidden"
+      >
+        {NAV.map((item) => (
+          <Link key={item.href} href={item.href} className="shrink-0 leading-[1.35] text-mk-text hover:text-mk-accent">
+            {item.label}
+          </Link>
+        ))}
+      </nav>
 
       <main>{children}</main>
 
