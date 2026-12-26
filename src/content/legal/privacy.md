@@ -1,6 +1,6 @@
 # Doser — Privacy Policy
 
-**Last updated:** 19 December 2026
+**Last updated:** 26 December 2026
 **Applies to:** the Doser mobile app for iOS (bundle identifier `com.doser.mobile`) and the
 Doser website, doserapp.com.
 
@@ -23,7 +23,9 @@ If you have any question about this policy or about your data, contact us at
   consumption session you choose to log.
 - That data is stored against your account — it is **not anonymous**.
 - We do **not** sell your data, share it with advertisers, or use it for advertising.
-- There is **no analytics SDK, no advertising SDK and no cross-app tracking** in the app.
+- There is **no advertising SDK and no cross-app tracking** in the app. Our subscription
+  provider, Adapty, receives limited technical data and records app opens and pay screen views
+  (section 4.9). It never receives your health data.
 - You can **delete your account and all of its data from inside the app**, at any time,
   without contacting us.
 
@@ -46,8 +48,8 @@ or data brokers.
 
 ## 4. What we collect
 
-We only collect what you type into the app, plus what is technically required to run an
-account. There is no background collection.
+We collect what you type into the app, what is technically required to run an account, crash
+reports (section 4.8) and subscription data (section 4.9).
 
 ### 4.1 Account data
 
@@ -123,10 +125,10 @@ This on-device data is removed when you sign out or delete the app.
 
 To be explicit, Doser does **not** collect or access:
 
-- Your location
+- Your precise location (GPS)
 - Your contacts, photos, camera or microphone
 - Your device advertising identifier (IDFA), and we do not ask for tracking permission
-- Analytics or usage-behaviour telemetry — there is no analytics SDK in the app
+- Analytics about how you use the app, apart from the subscription data in section 4.9
 - Performance telemetry or session recordings
 - Any health data held by Apple Health or any other app
 
@@ -155,6 +157,25 @@ and stack trace, your device model and operating system version, the app version
 **not** include your email, name, IP address, or any prescription, session or journal
 content.
 
+### 4.9 Subscription data
+
+We use Adapty to manage Premium subscriptions. Its software runs when you open the app, whether
+or not you subscribe. Adapty receives:
+
+- Your **internal account ID** and an ID for this installation of the app
+- Your **purchase history** in Doser and whether your subscription is active
+- Your **IP address**
+- Your device model, operating system version, app version, language, time zone and App Store
+  country, and the identifier Apple gives your device for our apps (IDFV)
+- **App opens, pay screen views and purchase events**
+
+To find your IP address, Adapty’s software asks a lookup service called **ipify**
+(api.ipify.org), which sees the address in order to return it. ipify says it does not log
+visitor information.
+
+Adapty does **not** receive your email, name, or any prescription, session, journal or
+onboarding goals data.
+
 ---
 
 ## 5. Who else processes your data
@@ -166,7 +187,7 @@ none of these providers is permitted to use your data for their own purposes.
 |---|---|---|
 | **Supabase** | Hosts our Postgres database and handles authentication | Everything in sections 4.1–4.5 |
 | **Fly.io** | Runs our API server, in its London region | The requests the app sends to our API, including health data, while they are handled. It does not store them |
-| **Adapty** | Manages subscription status and entitlements | A subscription profile identifier and your purchase/entitlement status. **No health data.** |
+| **Adapty** | Manages subscription status and entitlements | The subscription data described in section 4.9, including your IP address. **No health data** |
 | **Sentry** (Functional Software, Inc.) | Error and crash reporting | The crash reports described in section 4.8. **No health data** |
 | **Apple** | Processes App Store payments | Your payment details, which go to Apple directly — **we never see or store card details** |
 | **Resend** | Stores the email signup list and sends our email updates | Your email address and subscription status (section 4.7a). **No health data** |
@@ -201,6 +222,7 @@ You can ask us for a copy of these safeguards using the contact details in secti
 | Running your account and letting you sign in | Performance of a contract |
 | Storing your prescriptions, sessions, devices and preferences | Explicit consent (Art. 9(2)(a)), as this is health data |
 | Managing your subscription and entitlements | Performance of a contract |
+| Understanding how the pay screen and subscriptions perform (section 4.9) | Legitimate interests |
 | Keeping the service secure and preventing abuse | Legitimate interests |
 | Sending email updates you signed up for on our website | Consent — withdraw it at any time with the unsubscribe link |
 
