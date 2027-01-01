@@ -29,8 +29,8 @@ const STEPS = [
     body: "The product, amount, method and time. Saved in a few taps, without the admin.",
     card: "bg-mk-card-plum",
     num: "text-mk-lilac",
-    screen: "totals" as const,
-    crop: { x: 12, y: 314, w: 1182, h: 743 }, // session total card
+    screen: "sessions" as const,
+    crop: { x: 18, y: 1342, w: 1170, h: 744 }, // second session card
   },
   {
     n: "02",
@@ -175,7 +175,7 @@ export default function Home() {
       <section id="features" className="scroll-mt-6 bg-mk-raised">
         <div className={`${wrap} grid gap-12 py-[86px] lg:grid-cols-[595px_1fr] lg:gap-[90px]`}>
           <div className="flex items-center justify-center gap-5 rounded-[24px] bg-mk-overlay p-6 sm:gap-8 sm:p-8">
-            <PhoneFrame screen="totals" className="w-[46%] max-w-[240px]" sizes="240px" />
+            <PhoneFrame screen="sessions" className="w-[46%] max-w-[240px]" sizes="240px" />
             <PhoneFrame screen="prescriptions" className="w-[46%] max-w-[240px]" sizes="240px" />
           </div>
 
@@ -195,7 +195,7 @@ export default function Home() {
             <ul className="mt-8 space-y-3 text-[14px] leading-[1.4]">
               {[
                 "Weekly totals, day by day",
-                "Session totals worked out from what you enter",
+                "Patterns in your sessions over time",
                 "What’s left on every prescription",
               ].map((item) => (
                 <li key={item} className="flex items-baseline gap-3">

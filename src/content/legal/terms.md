@@ -23,8 +23,8 @@ does not provide medical advice, diagnosis or treatment.**
 
 - Nothing in the app is a recommendation to consume cannabis, or to consume any particular
   amount.
-- The dosage calculator produces **estimates** based on the figures you enter. Those estimates
-  are not clinically validated and may be wrong.
+- Any totals or estimates shown in the app come from the figures you enter. They are not
+  clinically validated and may be wrong.
 - Always follow the instructions of your prescriber or pharmacist. If they conflict with
   anything the app shows, **follow your prescriber, not the app**.
 - Never delay or disregard professional medical advice because of something you read in Doser.
